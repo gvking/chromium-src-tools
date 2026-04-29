@@ -41,6 +41,7 @@ LOF = [
 LOD = [
   'extensions',
   'locales',
+  'WidevineCdm',
 ]
 
 def make_zip(name, sofiles):
